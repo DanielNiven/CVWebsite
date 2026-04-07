@@ -1,13 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daniel Niven</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>Daniel Niven</h1>
-    <H2>About Me </H2>
-    <p>My name is Daniel Niven, I am a student at the University of Edinburgh. I am currently studying Computer Science and I am in my second year. I am originally from Glasgow, Scotland. I have a passion for technology and I am always looking for new ways to learn and improve my skills. In my free time, I enjoy playing video games, watching movies, and spending time with my friends and family.</p>   
+
+<body class="bg-gray-900">
+    <div class="text-sm text-white w-full">
+        <nav
+            class="relative h-[70px] flex items-center justify-between px-6 md:px-16 lg:px-24 xl:px-32 py-4 bg-white text-gray-900 transition-all shadow">
+            <ul class="hidden md:flex items-center space-x-8 md:pl-28">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul> <button aria-label="menu-btn" type="button"
+                class="menu-btn inline-block md:hidden active:scale-90 transition"> <svg
+                    xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+                    <path
+                        d="M3 7a1 1 0 1 0 0 2h24a1 1 0 1 0 0-2zm0 7a1 1 0 1 0 0 2h24a1 1 0 1 0 0-2zm0 7a1 1 0 1 0 0 2h24a1 1 0 1 0 0-2z" />
+                </svg> </button> <a href="https://linkedin.com/in/YOUR-LINK" target="_blank"
+                class="bg-blue-600 px-4 py-2 rounded-lg flex items-center gap-2 hover:bg-blue-700 transition"> <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/960px-LinkedIn_logo_initials.png"
+                    class="w-5 h-5 bg-white p-1 rounded" alt="LinkedIn"> <span
+                    class="text-white font-medium">LinkedIn</span> </a>
+            <div class="mobile-menu absolute top-[70px] left-0 w-full bg-white shadow-sm p-6 hidden md:hidden">
+                <ul class="flex flex-col space-y-4 text-lg">
+                    <li><a href="#" class="text-sm">Home</a></li>
+                    <li><a href="#" class="text-sm">About</a></li>
+                    <li><a href="#" class="text-sm">Projects</a></li>
+                    <li><a href="#" class="text-sm">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <script> const menuButtons = document.querySelectorAll('.menu-btn'); const mobileMenus = document.querySelectorAll('.mobile-menu'); menuButtons.forEach((btn, index) => { btn.addEventListener('click', () => { mobileMenus[index].classList.toggle('hidden'); }); }); </script>
+    <section class="min-h-[calc(100vh-70px)] flex items-center justify-center px-6 md:px-16 lg:px-24">
+    <div class="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+
+        <div class="flex justify-center">
+            <img src="Assets/Images/cv2.png"
+                 alt="Daniel Niven"
+                 class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover object-top border-4 border-white shadow-lg">
+        </div>
+
+        <div class="text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">
+                Daniel Niven
+            </h1>
+
+            <p class="text-xl md:text-2xl text-blue-400 mb-4">
+                Frontend Developer
+            </p>
+
+            <p class="text-gray-300 leading-7 mb-8 max-w-xl">
+                Applied Computing graduate with a strong interest in building clean, responsive and user-friendly applications using modern frontend technologies.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="https://linkedin.com/in/YOUR-LINK" target="_blank"
+                   class="bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-700 transition text-white font-medium">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/YOUR-GITHUB" target="_blank"
+                   class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-gray-900 transition text-white font-medium">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
 </body>
 </html>
